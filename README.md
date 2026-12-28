@@ -1,5 +1,7 @@
 # Migraci-n-de-calificaciones-crediticias-como-cadena-de-Markov
 Repositorio para almacenar los archivos del proyecto Migración de calificaciones crediticias como cadena de Markov para la clase de Procesos estocásticos.
+
+
 La industria financiera modela la calificación crediticia de una empresa como una cadena de Markov
 homogénea: con una matriz de transición anual P, la probabilidad de incumplimiento (default) a
 n años se obtiene de Pn. Probamos este supuesto con las matrices que publica S&P para empresas
